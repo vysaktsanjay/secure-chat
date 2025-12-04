@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Secure Chat</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <div class="title">Secure Chat</div>
+    <div class="actions">
+      <button id="endSessionBtn" title="End Session">End Session</button>
+      <button id="disconnectBtn" title="Disconnect">Disconnect</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section id="left">
+      <div class="card">
+        <h3>Profile</h3>
+
+        <input id="usernameInput" placeholder="Your name" />
+        <input id="partnerInput" placeholder="Partner's username (optional)" />
+        <input id="roomInput" placeholder="Room ID (leave blank for auto-generated)" />
+
+        <label>Profile Picture (optional)</label>
+        <input id="fileInput" type="file" />
+
+        <button id="joinBtn" class="primary">Create / Join Room</button>
+      </div>
+    </section>
+
+    <section id="right">
+      <div id="messages" class="messages"></div>
+
+      <div class="composer">
+        <input id="messageInput" placeholder="Type a message..." />
+        <button id="sendBtn">Send</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
